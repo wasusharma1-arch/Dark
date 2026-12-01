@@ -123,7 +123,7 @@ except ValueError as exc:
     raise RuntimeError("OWNER_ID must be a numeric Telegram user ID.") from exc
 ADMIN_ID = OWNER_ID     # owner remains the default admin
 YOUR_USERNAME = "@Darkownerr" #yeha tumhra username dala
-UPDATE_CHANNEL = 'https://t.me/Darkownerr" #yeha chnl link dalo
+UPDATE_CHANNEL = "https://t.me/Darkownerr" #yeha chnl link dalo
 # Default kept for backward compatibility with the existing deployment.
 # Admins can replace or disable it permanently with /setforce1.
 FORCE_JOIN_CHANNELS = {
